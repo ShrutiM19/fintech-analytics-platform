@@ -122,7 +122,7 @@ Notable: the `relationships` test on `stg_transactions.customer_id` verifies tha
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/shruti154/fintech-analytics-platform.git
+git clone https://github.com/ShrutiM19/fintech-analytics-platform.git
 cd fintech-analytics-platform
 
 # 2. Install Python dependencies
